@@ -1,4 +1,4 @@
-#!/home/vini300/teste/MeuAmbi/bin/python3
+#!/home/vini300/teste/MeuAmbi/bin/python
 # -*- coding: utf-8 -*-
 import re
 import sys

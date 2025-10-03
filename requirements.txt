@@ -1,0 +1,9 @@
+
+
+## Minimal requirements for deploying the dashboard to Streamlit
+# Only top-level packages required by the app are listed. Their dependencies
+# (numpy, dateutil, etc.) will be pulled automatically by pip.
+pandas==2.3.3
+streamlit==1.50.0
+plotly==6.3.1
+openpyxl==3.1.5
