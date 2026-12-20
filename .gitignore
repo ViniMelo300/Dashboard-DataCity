@@ -1,0 +1,12 @@
+# Ambiente virtual Python
+MeuAmbi/
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
